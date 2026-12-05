@@ -1,0 +1,14 @@
+{
+  "uuid": "fling@matti.github.io",
+  "name": "Fling",
+  "description": "Reports focused window PID/WM_CLASS/title and activates target apps for Fling share sheet.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version-name": "0.1.0"
+}

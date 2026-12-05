@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Fling
+Comment=Fast Linux Share Sheet
+Exec=fling %F
+Icon=emblem-shared-symbolic
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+NoDisplay=true

@@ -1,0 +1,19 @@
+[package]
+name = "fling"
+version = "0.1.0"
+edition = "2021"
+description = "Fast Linux share sheet for GNOME/Wayland (active window file detection, Flatpak portal clipboard, Telegram direct send, and drag-and-drop)"
+license = "MIT"
+
+[[bin]]
+name = "fling"
+path = "src/main.rs"
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.9", features = ["v1_5"] }
+gtk = { package = "gtk4", version = "0.11", features = ["gnome_46"] }
+libc = "0.2"
+
+[profile.release]
+lto = "thin"
+strip = true
