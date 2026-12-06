@@ -5,7 +5,7 @@ import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
 
 const IFACE_XML = `
 <node>
-  <interface name="io.github.matti.Fling">
+  <interface name="com.perkelelabs.Fling">
     <method name="FocusedWindow">
       <arg type="u" direction="out" name="pid"/>
       <arg type="s" direction="out" name="wm_class"/>
@@ -19,8 +19,8 @@ const IFACE_XML = `
 </node>
 `;
 
-const DBUS_PATH = '/io/github/matti/Fling';
-const FLING_WM_CLASS = 'io.github.matti.Fling';
+const DBUS_PATH = '/com/perkelelabs/Fling';
+const FLING_WM_CLASS = 'com.perkelelabs.Fling';
 
 export default class FlingExtension extends Extension {
     enable() {

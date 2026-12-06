@@ -17,7 +17,7 @@ use crate::core::ShareFile;
 use crate::proc_detect::{detect_active_file, detect_installed_apps, load_share_file};
 use crate::ui::ShareWindowController;
 
-const APP_ID: &str = "io.github.matti.Fling";
+const APP_ID: &str = "com.perkelelabs.Fling";
 
 #[derive(Debug, Default)]
 struct ParsedArgs {

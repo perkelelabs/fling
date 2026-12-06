@@ -1,5 +1,5 @@
 {
-  "uuid": "fling@matti.github.io",
+  "uuid": "fling@perkelelabs.com",
   "name": "Fling",
   "description": "Reports focused window PID/WM_CLASS/title and activates target apps for Fling share sheet.",
   "shell-version": [
@@ -10,5 +10,6 @@
     "50",
     "51"
   ],
+  "url": "https://github.com/perkelelabs/fling",
   "version-name": "0.1.0"
 }

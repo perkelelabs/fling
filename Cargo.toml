@@ -3,6 +3,7 @@ name = "fling"
 version = "0.1.0"
 edition = "2021"
 description = "Fast Linux share sheet for GNOME/Wayland (active window file detection, Flatpak portal clipboard, Telegram direct send, and drag-and-drop)"
+repository = "https://github.com/perkelelabs/fling"
 license = "MIT"
 
 [[bin]]

@@ -12,8 +12,8 @@ pub fn query_focused_window() -> Option<FocusInfo> {
     // Primary: Fling's own GNOME Shell extension (includes exact PID).
     if let Ok(reply) = conn.call_sync(
         Some("org.gnome.Shell"),
-        "/io/github/matti/Fling",
-        "io.github.matti.Fling",
+        "/com/perkelelabs/Fling",
+        "com.perkelelabs.Fling",
         "FocusedWindow",
         None,
         Some(glib::VariantTy::new("(uss)").unwrap()),
@@ -61,7 +61,7 @@ pub fn query_focused_window() -> Option<FocusInfo> {
 pub fn activate_app(desktop_id: &str) -> bool {
     if let Ok(conn) = gio::bus_get_sync(gio::BusType::Session, gio::Cancellable::NONE) {
         for (path, iface) in [
-            ("/io/github/matti/Fling", "io.github.matti.Fling"),
+            ("/com/perkelelabs/Fling", "com.perkelelabs.Fling"),
             (
                 "/pet/repo/Petlauncher/Extension",
                 "pet.repo.Petlauncher.Extension",

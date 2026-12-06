@@ -6,16 +6,16 @@ PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # 1. Desktop entry
 mkdir -p "${HOME}/.local/share/applications"
 sed "s|^Exec=.*|Exec=${HOME}/.local/bin/fling %F|" \
-   "${PROJECT_DIR}/data/io.github.matti.Fling.desktop" \
-   > "${HOME}/.local/share/applications/io.github.matti.Fling.desktop"
+   "${PROJECT_DIR}/data/com.perkelelabs.Fling.desktop" \
+   > "${HOME}/.local/share/applications/com.perkelelabs.Fling.desktop"
 update-desktop-database "${HOME}/.local/share/applications" 2>/dev/null || true
 
 # 2. GNOME Shell extension
-EXT_DIR="${HOME}/.local/share/gnome-shell/extensions/fling@matti.github.io"
+EXT_DIR="${HOME}/.local/share/gnome-shell/extensions/fling@perkelelabs.com"
 mkdir -p "$EXT_DIR"
-cp "${PROJECT_DIR}/gnome/fling@matti.github.io/metadata.json" "$EXT_DIR/"
-cp "${PROJECT_DIR}/gnome/fling@matti.github.io/extension.js" "$EXT_DIR/"
-gnome-extensions enable fling@matti.github.io 2>/dev/null || true
+cp "${PROJECT_DIR}/gnome/fling@perkelelabs.com/metadata.json" "$EXT_DIR/"
+cp "${PROJECT_DIR}/gnome/fling@perkelelabs.com/extension.js" "$EXT_DIR/"
+gnome-extensions enable fling@perkelelabs.com 2>/dev/null || true
 
 # 3. Nautilus right-click script
 NAUTILUS_SCRIPTS="${HOME}/.local/share/nautilus/scripts"
